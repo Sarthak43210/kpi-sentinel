@@ -1,0 +1,6 @@
+{
+  "name": "RetinaCheck",
+  "description": "A simple retinal screening demo inspired by RETFound (Nature, 2023), illustrating few-label disease detection with attention heatmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
